@@ -1,7 +1,11 @@
 Kingnam Bobo Black / 荆南波波黑
 PostScript names in the supplied font: KingnamBobo-Black / KNBBH
 Source: the site owner's installed kingnam_bobo_black.ttf.
-The unmodified font is bundled with the site for portable web rendering.
+The original TrueType file is retained in the project. The static site
+uses two WOFF2 files for web rendering. kingnam-bobo-black.woff2 carries
+the complete character set. kingnam-bobo-ui.woff2 is a subset for the
+visitor interface and catalog, named Shiori UI Black internally.
+Both preserve the copyright information and glyph metrics of the source.
 
 Copyright strings embedded in the original font:
 (c) Copyright Shanghai Etrump Information Technology Co.
