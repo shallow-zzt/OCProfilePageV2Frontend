@@ -1,0 +1,8 @@
+Kingnam Bobo Black / 荆南波波黑
+PostScript names in the supplied font: KingnamBobo-Black / KNBBH
+Source: the site owner's installed kingnam_bobo_black.ttf.
+The unmodified font is bundled with the site for portable web rendering.
+
+Copyright strings embedded in the original font:
+(c) Copyright Shanghai Etrump Information Technology Co.
+(c) 2020 光谷字造创意有限公司
